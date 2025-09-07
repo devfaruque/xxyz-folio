@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<title>Learn jQuary 03 | Project </title>
+
+		<!-- Main CSS -->
+
+		<link rel="stylesheet" type="text/css" href="css/style.css">
+		<link rel="stylesheet" type="text/css" href="css/sliderstyle.css">
+		<link rel="stylesheet" type="text/css" href="css/aboutstyle.css">
+
+	</head>
+	<body>
+
+
+		<!-- Header -->
+
+
+<header>
+	  <a href="#" id="logo">Logo</a>
+	  <nav>
+	    <a href="#" id="menu-icon"></a>
+	    <ul>
+	      <li><a href="#" class="current">Home</a></li>
+	      <li><a href="#">About</a></li>
+	      <li><a href="#">Work</a></li>
+	      <li><a href="#">Blog</a></li>
+	      <li><a href="#">Contact</a></li>
+	    </ul>
+	  </nav>
+	</header>
+
+    <section>
+		  <div id="holder">
+		    <a href="#" class="pop" data-toggle="popover" title="Popover Header" data-content="Some content inside the popover">      
+		      <div class="dot"></div>
+		      <div class="pulse"></div>
+		    </a>
+		  </div>
+		  
+		  <h1></h1>
+	</section>
+		<div class="pop">
+		     &nbsp;     <a href="#"></a>
+		</div>
+		  
+		<div>
+		    <span id="smiley" data-title="smile" data-toggle="clickover">
+		        <i class="icon-comment"></i>
+		    </span>
+		</div>
+	  
+
+		<!-- Header -->
+
+
+ <!--Slider-->
+
+	<div id="slider">  
+	  <div class="slide" style="background:dodgerBlue;">
+	    <img src="https://img.fotocommunity.com/peacefull-95e65145-d050-4957-9ddc-85dd60689d45.jpg?height=500" >
+	  </div>
+	  
+	  <div class="slide" style="background:coral;">
+	     <img src="https://render.fineartamerica.com/images/images-profile-flow/400/images/artworkimages/mediumlarge/2/sunset-storm-haystack-rock-canon-beach-oregon-coast-tl-mair.jpg" >
+	  </div>
+	 
+	  <div class="slide" style="background:crimson;">
+	    <img src=" https://render.fineartamerica.com/images/images-profile-flow/400/images-medium-large-5/1-tourists-at-eiffel-tower-paris-panoramic-images.jpg" >
+	  </div>
+	  
+	  <div class="slide" style="background: #6edf10;">
+	    <img src="https://dmasia.travel/wp-content/uploads/2019/09/vit3-1000x350.jpg" >
+	  </div>
+	  
+	  <!--Controlling arrows-->
+	  <span class="controls" onclick="prevSlide(-1)" id="left-arrow"><i class="fa fa-arrow-left" aria-hidden="true"></i>
+	</span>
+	  <span class="controls" id="right-arrow" onclick="nextSlide(1)"><i class="fa fa-arrow-right" aria-hidden="true"></i>
+	</span>
+	</div>
+	  <div id="dots-con">
+	 <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+	 </div>
+
+
+<!-- Slider -->
+
+<!-- About Section -->
+
+	<div id="fullpage">
+	    <section class="section">
+	     <div class="container">
+	       <div class="row">
+	         <div class="col-sm-8 col-sm-offset-2">
+	           <p class="text-center">About Section The Animations</p>
+	         </div>
+	        </div>
+	      </div>
+	    </section>
+	    <section class="section second">
+	      <div class="container">
+	        <div class="row">
+	          <div class="col-sm-4 is-animated">
+	            <img class="img-responsive" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/210284/nature.jpeg">
+	          </div>
+	          <div class="col-sm-4 is-animated">
+	            <img class="img-responsive" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/210284/people.png">
+	          </div>
+	          <div class="col-sm-4 is-animated">
+	            <img class="img-responsive" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/210284/tech.jpeg">
+	          </div>
+	          <div class="col-xs-12 text-center is-animated__single">
+	             <button type="button" class="btn btn-lg">A Simple Button</button>
+	          </div>
+	        </div><!--end of row-->
+	      </div><!--end of container-->
+	    </section>
+	    <section class="section third">
+	      <div class="container">
+	        <div class="row">
+	          <div class="col-sm-3 col-sm-offset-3 is-animated">
+	            <img class="img-responsive" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/210284/tech_(1).jpeg">
+	          </div>
+	          <div class="col-sm-3 is-animated">
+	            <img class="img-responsive" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/210284/any.jpeg">
+	          </div>
+	           <div class="col-xs-12 text-center is-animated__single">
+	             <button type="button" class="btn btn-lg">A Simple Button</button>
+	          </div>
+	        </div><!--end of row-->
+	      </div><!--end of container-->
+	    </section>
+	    <section class="section fourth">
+	      <div class="container">
+	        <div class="row">
+	          <div class="col-xs-12 is-animated">
+	            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+	            tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+	            quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+	            consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+	            cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+	            proident, sunt in culpa qui officia deserunt mollit anim id est laborum..</p>
+	          </div>
+	          <div class="col-xs-12 is-animated">
+	            <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.</p>
+	          </div>
+	          <div class="col-xs-12 text-center is-animated__single">
+	             <button type="button" class="btn btn-lg">Thank You!</button>
+	          </div>
+	        </div><!--end of row-->
+	      </div><!--end of container-->
+	    </section>
+	</div>
+
+
+<!-- About Section -->
+
+		
+		
+
+
+
+
+
+
+
+		 
+
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+
+
+		<!-- jQuery CDN -->
+
+  	<script src="https://code.jquery.com/jquery-3.7.1.min.js" ></script>
+
+
+    <!-- MAIN JS -->
+
+    <script type="text/javascript" src="js/main.js"></script>
+    <script type="text/javascript" src="js/slidermain.js"></script>
+    <script type="text/javascript" src="js/aboutmain.js"></script>
+
+	</body>
+</html>
